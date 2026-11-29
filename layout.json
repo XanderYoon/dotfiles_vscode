@@ -5,6 +5,8 @@
     "workbench.view.extension.claude-sessions-sidebar": 2,
     "terminal": 2
   },
-  "viewLocations": {},
+  "viewLocations": {
+    "workbench.view.search": "workbench.view.explorer"
+  },
   "viewContainerBadgeEnablementStates": {}
 }
