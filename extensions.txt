@@ -1,0 +1,23 @@
+# Agent tools
+OpenAI.chatgpt
+anthropic.claude-code
+Factory.factory-vscode-extension
+
+# Editor and languages
+Catppuccin.catppuccin-vsc
+esbenp.prettier-vscode
+ms-python.python
+ms-vscode.cpptools
+vscjava.vscode-java-pack
+
+# Source control
+GitHub.vscode-pull-request-github
+GitLab.gitlab-workflow
+
+# Databases and cloud
+ms-ossdata.vscode-pgsql
+DBCode.dbcode
+Snowflake.snowflake-vsc
+ms-azuretools.vscode-containers
+docker.docker
+AmazonWebServices.aws-toolkit-vscode

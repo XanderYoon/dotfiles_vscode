@@ -1,0 +1,22 @@
+{
+  "name": "factory-sidebar",
+  "displayName": "Factory Sidebar",
+  "description": "Launch the official Factory Droid integration from the left sidebar.",
+  "publisher": "local-dotfiles",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.148.0" },
+  "main": "./extension.js",
+  "extensionDependencies": ["Factory.factory-vscode-extension"],
+  "contributes": {
+    "viewsContainers": {
+      "secondarySidebar": [
+        { "id": "factory-launcher", "title": "Factory", "icon": "$(hubot)" }
+      ]
+    },
+    "views": {
+      "factory-launcher": [
+        { "id": "factory-launcher.start", "name": "Factory Droid" }
+      ]
+    }
+  }
+}

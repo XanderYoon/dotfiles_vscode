@@ -1,0 +1,10 @@
+{
+  "viewContainerLocations": {
+    "workbench.view.extension.codexViewContainer": 2,
+    "workbench.view.extension.claude-sidebar": 2,
+    "workbench.view.extension.claude-sessions-sidebar": 2,
+    "terminal": 2
+  },
+  "viewLocations": {},
+  "viewContainerBadgeEnablementStates": {}
+}
