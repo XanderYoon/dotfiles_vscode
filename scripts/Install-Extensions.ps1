@@ -13,7 +13,8 @@ if (-not $cli) {
     throw "VS Code CLI '$CodeCommand' was not found. Add VS Code to PATH or pass -CodeCommand."
 }
 
-$extensions = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot 'extensions.txt') |
+$root = Split-Path -Parent $PSScriptRoot
+$extensions = @(Get-Content -LiteralPath (Join-Path $root 'extensions\extensions.txt') |
     ForEach-Object { $_.Trim() } |
     Where-Object { $_ -and -not $_.StartsWith('#') })
 
@@ -44,5 +45,5 @@ if ($installExitCode -ne 0) {
 Write-Host "Verified all $($extensions.Count) extensions in '$Profile'."
 
 & (Join-Path $PSScriptRoot 'Build-FactorySidebar.ps1')
-& $cli.Source @profileArgs --install-extension (Join-Path $PSScriptRoot 'factory-sidebar.vsix')
+& $cli.Source @profileArgs --install-extension (Join-Path $root 'extensions\factory-sidebar.vsix')
 if ($LASTEXITCODE -ne 0) { throw 'Factory Sidebar installation failed.' }

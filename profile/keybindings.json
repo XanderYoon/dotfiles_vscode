@@ -1,0 +1,168 @@
+[
+  {
+    "key": "ctrl+shift+p",
+    "mac": "cmd+shift+p",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "workbench.action.alignQuickInputCenter",
+        "workbench.action.showCommands"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+p",
+    "mac": "cmd+p",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "workbench.action.alignQuickInputCenter",
+        "workbench.action.quickOpen"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+shift+f",
+    "mac": "cmd+shift+f",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "workbench.action.alignQuickInputCenter",
+        "workbench.action.quickTextSearch"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+t",
+    "mac": "cmd+t",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "workbench.action.alignQuickInputCenter",
+        "workbench.action.showAllSymbols"
+      ]
+    }
+  },
+  {
+    "key": "ctrl+h",
+    "command": "-editor.action.startFindReplaceAction"
+  },
+  {
+    "key": "ctrl+h",
+    "mac": "ctrl+h",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "ctrl+l",
+    "mac": "cmd+l",
+    "command": "-editor.action.expandLineSelection"
+  },
+  {
+    "key": "ctrl+l",
+    "mac": "cmd+l",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "ctrl+b",
+    "mac": "cmd+b",
+    "command": "-workbench.action.toggleSidebarVisibility"
+  },
+  {
+    "key": "ctrl+shift+h",
+    "mac": "cmd+shift+h",
+    "command": "-workbench.action.replaceInFiles"
+  },
+  {
+    "key": "ctrl+shift+h",
+    "mac": "cmd+shift+h",
+    "command": "workbench.action.splitEditorLeft"
+  },
+  {
+    "key": "ctrl+shift+l",
+    "mac": "cmd+shift+l",
+    "command": "-editor.action.selectHighlights"
+  },
+  {
+    "key": "ctrl+shift+l",
+    "mac": "cmd+shift+l",
+    "command": "workbench.action.splitEditorRight"
+  },
+  {
+    "key": "ctrl+alt+h",
+    "mac": "cmd+alt+h",
+    "command": "workbench.action.terminal.focusPreviousPane",
+    "when": "terminalIsOpen"
+  },
+  {
+    "key": "ctrl+alt+l",
+    "mac": "cmd+alt+l",
+    "command": "workbench.action.terminal.focusNextPane",
+    "when": "terminalIsOpen"
+  },
+  {
+    "key": "ctrl+alt+f",
+    "mac": "cmd+alt+f",
+    "command": "editor.action.startFindReplaceAction",
+    "when": "editorFocus"
+  },
+  {
+    "key": "ctrl+alt+shift+f",
+    "mac": "cmd+alt+shift+f",
+    "command": "workbench.action.replaceInFiles"
+  },
+  {
+    "key": "ctrl+e",
+    "mac": "cmd+e",
+    "command": "-workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+e",
+    "mac": "cmd+e",
+    "command": "editor.action.expandLineSelection",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+shift+d",
+    "mac": "cmd+shift+d",
+    "command": "-workbench.view.debug"
+  },
+  {
+    "key": "ctrl+shift+d",
+    "mac": "cmd+shift+d",
+    "command": "editor.action.selectHighlights",
+    "when": "editorFocus"
+  },
+  {
+    "key": "ctrl+shift+b",
+    "mac": "cmd+shift+b",
+    "command": "-workbench.action.tasks.build"
+  },
+  {
+    "key": "ctrl+k b",
+    "mac": "cmd+k b",
+    "command": "workbench.action.tasks.build"
+  },
+  {
+    "key": "ctrl+k a",
+    "mac": "cmd+k a",
+    "command": "chatgpt.openSidebar"
+  },
+  {
+    "key": "ctrl+k c",
+    "mac": "cmd+k c",
+    "command": "claude-vscode.sidebar.open"
+  },
+  {
+    "key": "ctrl+k d",
+    "mac": "cmd+k d",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "factory-vscode-extension.openFactory",
+        "workbench.action.terminal.moveToTerminalPanel"
+      ]
+    }
+  }
+]

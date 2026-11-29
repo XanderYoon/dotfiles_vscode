@@ -3,13 +3,19 @@ param()
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
-Add-Type -AssemblyName System.IO.Compression.FileSystem
-$output = Join-Path $PSScriptRoot 'factory-sidebar.vsix'
+# ZipFileExtensions lives in this facade on Windows PowerShell 5.1.
+# PowerShell 7 already exposes it from System.IO.Compression.
+if ($PSVersionTable.PSEdition -eq 'Desktop') {
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+}
+$root = Split-Path -Parent $PSScriptRoot
+$extensionDir = Join-Path $root 'extensions\factory-sidebar'
+$output = Join-Path $root 'extensions\factory-sidebar.vsix'
 $stream = [IO.File]::Open($output, [IO.FileMode]::Create)
 $archive = [IO.Compression.ZipArchive]::new($stream, [IO.Compression.ZipArchiveMode]::Create)
 try {
     foreach ($name in @('package.json', 'extension.js')) {
-        $source = Join-Path $PSScriptRoot "factory-sidebar/$name"
+        $source = Join-Path $extensionDir $name
         [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $source, "extension/$name") | Out-Null
     }
     $files = @{
