@@ -107,6 +107,12 @@
     "command": "workbench.action.terminal.split"
   },
   {
+    "key": "ctrl+alt+w",
+    "mac": "cmd+alt+w",
+    "command": "workbench.action.terminal.kill",
+    "when": "terminalFocus"
+  },
+  {
     "key": "ctrl+alt+f",
     "mac": "cmd+alt+f",
     "command": "editor.action.startFindReplaceAction",

@@ -30,11 +30,12 @@ Ctrl+B no longer toggles the primary sidebar.
 | Toggle the terminal | Ctrl+` | Ctrl+` | Default |
 | New terminal | Ctrl+Shift+` | Ctrl+Shift+` | Default |
 | Split the terminal | Ctrl+Alt+J | Cmd+Alt+J | Custom |
+| Kill the focused terminal | Ctrl+Alt+W | Cmd+Alt+W | Custom |
 | Focus the previous terminal pane | Ctrl+Alt+H | Cmd+Alt+H | Custom |
 | Focus the next terminal pane | Ctrl+Alt+L | Cmd+Alt+L | Custom |
 | Switch terminal tabs | Ctrl+PageUp, Ctrl+PageDown | Cmd+Shift+[, Cmd+Shift+] | Default |
 
-VS Code has one Split Terminal command, bound here to Ctrl+Alt+J. Ctrl+Shift+5 still splits as well. The split follows the shape of the terminal's container, and this profile keeps the terminal in the left sidebar. Ctrl+Alt+H and Ctrl+Alt+L move between panes in that split. They apply while a terminal is open.
+VS Code has one Split Terminal command, bound here to Ctrl+Alt+J. Ctrl+Shift+5 still splits as well. Ctrl+Alt+W kills the terminal that has focus and leaves the shell's Ctrl+W (delete the previous word) in place. The split follows the shape of the terminal's container, and this profile keeps the terminal in the left sidebar. Ctrl+Alt+H and Ctrl+Alt+L move between panes in that split. They apply while a terminal is open.
 
 ## Find and replace
 
