@@ -4,35 +4,31 @@
 
 The top bar uses a hamburger for the VS Code menus and keeps the Command Center in the middle.
 
-## Set up on Windows
+## Set up
 
-1. In VS Code, run **Preferences: Open Profiles (UI)**. Open the dropdown next to **New Profile**, choose **Import Profile…**, and select `profile/Agent Workbench.code-profile`. Choose **Create**. [VS Code profiles documentation](https://code.visualstudio.com/docs/configure/profiles)
-2. In PowerShell, run the extension installer from this folder. It targets the **Agent Workbench** profile and verifies every extension listed in `extensions/extensions.txt`.
+`scripts/Install.ps1` is the setup script for Windows, macOS, and Linux. It rebuilds the profile, merges settings, keybindings, application settings, and layout into the default VS Code profile, installs the extensions, and installs the PowerShell profile. Open VS Code once before the first run so its user directory exists.
 
-   ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Install-Extensions.ps1
-   ```
+Windows, from this folder:
 
-3. Install the JetBrainsMono Nerd Font TTFs from `JetBrainsMono.zip` and restart VS Code so it picks up the font. The profile falls back to JetBrains Mono or the system monospace font when needed. [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases)
-4. Open a project with the profile. VS Code remembers which profile you use for that project.
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Install.ps1
+```
 
-   ```powershell
-   code --profile 'Agent Workbench' 'D:\path\to\project'
-   ```
-5. For the hamburger menu, run **Preferences: Open Application Settings (JSON)** and add the two keys from `profile/application-settings.json`. VS Code applies these keys to all profiles. [VS Code layout documentation](https://code.visualstudio.com/docs/configure/custom-layout)
-
-
-## Set up on macOS and Linux
-
-The same scripts run in PowerShell 7. `scripts/Build-Profile.ps1`, `scripts/Build-FactorySidebar.ps1`, and `scripts/Install-Extensions.ps1` have no separate copy. `scripts/Install-PowerShellProfile.ps1` installs the profile to `~/.config/powershell/Microsoft.PowerShell_profile.ps1`, or `$XDG_CONFIG_HOME/powershell` when that variable is set. Latte PSReadLine colors apply on every platform. The Windows console-background workaround stays on Windows.
-
-macOS shortcuts use Cmd where `profile/keybindings.json` sets `mac`. Linux uses the same Ctrl chords as Windows. The organized list is [profile/HOTKEYS.md](profile/HOTKEYS.md).
+macOS and Linux, with PowerShell 7:
 
 ```bash
-pwsh -NoProfile -File ./scripts/Install-Extensions.ps1
-pwsh -NoProfile -File ./scripts/Install-PowerShellProfile.ps1
-pwsh -NoProfile -File ./scripts/Build-Profile.ps1
+pwsh -NoProfile -File ./scripts/Install.ps1
 ```
+
+The script keeps keys already in your user `settings.json`, such as a Python interpreter path, and overwrites keys that this repo defines. The first run saves `settings.json.before-dotfiles` and `keybindings.json.before-dotfiles` next to those files. Reload the window when it finishes.
+
+`profile/Agent Workbench.code-profile` is rebuilt every run. Importing it from **Preferences: Open Profiles (UI)** is optional. [VS Code profiles documentation](https://code.visualstudio.com/docs/configure/profiles)
+
+Install the JetBrainsMono Nerd Font and restart VS Code so the editor picks it up. The profile falls back to JetBrains Mono or the system monospace font. [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases)
+
+macOS shortcuts use Cmd where `profile/keybindings.json` sets `mac`. The secondary sidebar stays Ctrl+H because Cmd+H hides the app. Linux uses the same Ctrl chords as Windows. The list is [profile/HOTKEYS.md](profile/HOTKEYS.md).
+
+`scripts/Install-PowerShellProfile.ps1` writes `~/.config/powershell/Microsoft.PowerShell_profile.ps1` on macOS and Linux, or `$XDG_CONFIG_HOME/powershell` when that variable is set. On Windows it writes both Windows PowerShell and PowerShell 7 profile paths under Documents. Latte PSReadLine colors apply on every platform. The Windows console-background workaround stays on Windows.
 ## Switch between agents
 
 | Windows shortcut | Action |

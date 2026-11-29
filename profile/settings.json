@@ -23,6 +23,7 @@
   "diffEditor.hideUnchangedRegions.enabled": true,
   "chatgpt.followUpQueueMode": "queue",
   "claudeCode.preferredLocation": "sidebar",
+  "terminal.integrated.rightClickBehavior": "default",
   "terminal.integrated.fontFamily": "'JetBrains Mono', 'JetBrainsMono Nerd Font', Consolas, monospace",
   "terminal.integrated.fontSize": 13,
   "terminal.integrated.minimumContrastRatio": 1,

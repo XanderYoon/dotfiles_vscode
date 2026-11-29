@@ -102,6 +102,11 @@
     "when": "terminalIsOpen"
   },
   {
+    "key": "ctrl+alt+j",
+    "mac": "cmd+alt+j",
+    "command": "workbench.action.terminal.split"
+  },
+  {
     "key": "ctrl+alt+f",
     "mac": "cmd+alt+f",
     "command": "editor.action.startFindReplaceAction",
